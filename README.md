@@ -21,7 +21,7 @@ Instead of just learning concepts, I'm turning them into working projects, one d
 | 02 | Counter App | ✅ Completed |
 | 03 | Digital Clock | ✅ Completed |
 | 04 | Light Switch | ✅ Completed |
-| 05 | Coming Soon | ⏳ |
+| 05 | Random Quote | ✅ Completed |
 | 06 | Coming Soon | ⏳ |
 | 07 | Coming Soon | ⏳ |
 | 08 | Coming Soon | ⏳ |
