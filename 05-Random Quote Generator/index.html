@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quote Bloom | Random Quote Generator</title>
+
+    <script src="https://unpkg.com/css-doodle@0.40.0/css-doodle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+
+        <css-doodle>
+            @grid: 1 / 100% auto (16/9);
+            --c: #b6a8f2, #f2a7b8, #422abf x3, #1c1b1b;
+
+            @content: @svg(
+                viewBox: -57 -57 114 114;
+                stroke-linejoin: round;
+
+                circle*2400 {
+                    fill: @p(--c);
+                    r: $(.37 + abs.sin(8π/@N*@n(-1)*2));
+                    cx, cy: @Plot(
+                        r: 50 + 8*(sin(9t)*tan(14t) + tan(3t));
+                    );
+                };
+            );
+        </css-doodle>
+
+
+
+        <main class="content">
+
+            <div class="top-label">
+                <span class="sparkle">✦</span>
+                A LITTLE DOSE OF INSPIRATION
+                <span class="sparkle">✦</span>
+            </div>
+
+            <h1>Quote <span>Bloom.</span></h1>
+
+            <p class="subtitle">
+                A little inspiration for your everyday.
+            </p>
+
+
+
+
+            <section class="quote-card">
+
+                <div class="quote-icon">“</div>
+
+                <p id="quote">
+                    The secret of getting ahead is getting started.
+                </p>
+
+                <div class="divider"></div>
+
+                <p class="author" id="author">
+                    Mark Twain
+                </p>
+
+                <div class="card-footer">
+
+                    <span class="quote-tag">✧ Daily Inspiration</span>
+
+                    <button class="copy-btn" id="copyBtn">
+                        Copy ↗
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <button class="generate-btn" id="generateBtn">
+                <span>✦</span>
+                Generate Quote
+                <span>↗</span>
+            </button>
+
+
+            <p class="footer-text">
+                Words have the power to change perspectives.
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
