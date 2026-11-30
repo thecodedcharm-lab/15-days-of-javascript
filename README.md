@@ -22,7 +22,7 @@ Instead of just learning concepts, I'm turning them into working projects, one d
 | 03 | Digital Clock | ✅ Completed |
 | 04 | Light Switch | ✅ Completed |
 | 05 | Random Quote | ✅ Completed |
-| 06 | Coming Soon | ⏳ |
+| 06 | Character Counter | ✅ Completed |
 | 07 | Coming Soon | ⏳ |
 | 08 | Coming Soon | ⏳ |
 | 09 | Coming Soon | ⏳ |
