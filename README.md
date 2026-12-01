@@ -23,7 +23,7 @@ Instead of just learning concepts, I'm turning them into working projects, one d
 | 04 | Light Switch | ✅ Completed |
 | 05 | Random Quote | ✅ Completed |
 | 06 | Character Counter | ✅ Completed |
-| 07 | Coming Soon | ⏳ |
+| 07 | Simple Calculator |  ✅ Completed  |
 | 08 | Coming Soon | ⏳ |
 | 09 | Coming Soon | ⏳ |
 | 10 | Coming Soon | ⏳ |
@@ -49,7 +49,7 @@ Every project is an opportunity to:
 
 ## 📈 Progress
 
-**Day 05 / 15 completed**
+**Day 07 / 15 completed**
 
 15 days. 15 projects. A lot of learning ahead!
 
