@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberVault | Password Security</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="gridBackground"></div>
+    <div class="glow glowOne"></div>
+    <div class="glow glowTwo"></div>
+
+    <main class="container">
+
+        <div class="topBar">
+            <div class="brand">
+                <span class="brandIcon">⬡</span>
+                CYBERVAULT
+            </div>
+
+            <div class="systemStatus">
+                <span class="statusDot"></span>
+                SYSTEM ONLINE
+            </div>
+        </div>
+
+        <section class="securityCard">
+
+            <div class="cardTop">
+                <span>AUTHENTICATION MODULE</span>
+                <span>SEC_008</span>
+            </div>
+
+            <div class="lockIcon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="10" width="16" height="12" rx="2"
+                        stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 10V7a4 4 0 0 1 8 0v3"
+                        stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="12" cy="16" r="1.5"
+                        fill="currentColor"/>
+                </svg>
+            </div>
+
+            <h1>SECURE YOUR<br><span>IDENTITY.</span></h1>
+
+            <p class="description">
+                Your security starts with a strong password.
+                Keep your credentials protected.
+            </p>
+
+            <div class="inputHeading">
+                <label for="password">PASSWORD INPUT</label>
+                <span>ENCRYPTED FIELD</span>
+            </div>
+
+            <div class="passwordBox">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password..."
+                >
+
+                <button class="toggleBtn" id="toggleBtn" type="button">
+                    <svg id="eyeIcon" viewBox="0 0 24 24" fill="none">
+                        <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"
+                            stroke="currentColor" stroke-width="1.7"/>
+                        <circle cx="12" cy="12" r="3"
+                            stroke="currentColor" stroke-width="1.7"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="strengthArea">
+
+                <div class="strengthInfo">
+                    <span>SECURITY LEVEL</span>
+                    <span class="strengthText">STRONG</span>
+                </div>
+
+                <div class="strengthBar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+            <button class="accessBtn">
+                <span>INITIALIZE ACCESS</span>
+                <span class="arrow">↗</span>
+            </button>
+
+            <div class="cardFooter">
+                <span>256-BIT ENCRYPTION</span>
+                <span>● SECURE CONNECTION</span>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>CYBERVAULT © 2026</span>
+            <span>PRIVACY IS POWER.</span>
+        </footer>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
