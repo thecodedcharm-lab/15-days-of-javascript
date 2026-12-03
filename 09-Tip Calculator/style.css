@@ -1,0 +1,447 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E9DDCB;
+    font-family: 'DM Sans', sans-serif;
+    color: #293321;
+    position: relative;
+    isolation: isolate;
+}
+
+
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.22;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
+}
+
+.background-shape {
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.shape-one {
+    width: 35vw;
+    height: 35vw;
+    max-width: 480px;
+    max-height: 480px;
+    background: #59664A;
+    border-radius: 50%;
+    right: 7%;
+    top: -12%;
+    opacity: 0.85;
+}
+
+.shape-two {
+    width: 230px;
+    height: 230px;
+    background: #34442D;
+    left: 8%;
+    bottom: -8%;
+    transform: rotate(15deg);
+}
+
+.shape-three {
+    width: 300px;
+    height: 300px;
+    background: #C9B49B;
+    right: 10%;
+    bottom: -20%;
+    border-radius: 50%;
+}
+
+
+
+
+.calculator {
+    width: min(850px, 88vw);
+    max-height: 94dvh;
+    padding: clamp(20px, 4vh, 42px) clamp(22px, 5vw, 55px);
+    background: #F4E9D9;
+    border: 2px solid #D8C8B2;
+    border-radius: clamp(25px, 4vw, 55px);
+    position: relative;
+    box-shadow:
+        0 25px 70px rgba(42, 49, 32, 0.18),
+        inset 0 0 30px rgba(255, 255, 255, 0.3);
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: clamp(10px, 2.5vh, 25px);
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 0.95;
+    letter-spacing: -3px;
+    color: #26321D;
+}
+
+.header p {
+    font-size: clamp(14px, 2.1vw, 26px);
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.heading-line {
+    width: clamp(140px, 25vw, 320px);
+    height: 3px;
+    margin-top: 18px;
+    background: linear-gradient(to right, #26321D 60%, #C8BCA9 60%);
+}
+
+.cloche {
+    width: clamp(75px, 15vw, 155px);
+    flex-shrink: 0;
+}
+
+.cloche svg {
+    width: 100%;
+}
+
+
+
+.input-section label {
+    display: block;
+    font-size: clamp(16px, 2.2vw, 24px);
+    font-weight: 700;
+    margin: clamp(12px, 2vh, 20px) 0 10px;
+}
+
+.bill-input {
+    height: clamp(55px, 9vh, 82px);
+    border: 1.5px solid #777A60;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 22px;
+    background: rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+}
+
+.bill-input:focus-within {
+    border-color: #34442D;
+    box-shadow: 0 0 0 4px rgba(52, 68, 45, 0.1);
+}
+
+.bill-input span {
+    font-size: clamp(25px, 3.5vw, 40px);
+    font-weight: 800;
+}
+
+.bill-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: clamp(25px, 3.5vw, 40px);
+    font-weight: 800;
+    color: #293321;
+    padding-left: 12px;
+}
+
+.bill-input input::-webkit-inner-spin-button,
+.bill-input input::-webkit-outer-spin-button {
+    appearance: none;
+}
+
+
+
+.tip-options {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(6px, 1.3vw, 13px);
+}
+
+.tip-btn {
+    min-width: 0;
+    height: clamp(43px, 7vh, 65px);
+    border: 1.5px solid #536047;
+    border-radius: 40px;
+    background: transparent;
+    color: #293321;
+    font-family: inherit;
+    font-size: clamp(12px, 1.8vw, 22px);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.tip-btn:hover {
+    background: #D8D8BF;
+    transform: translateY(-3px);
+}
+
+.tip-btn.active {
+    background: #34442D;
+    color: #F4E9D9;
+    box-shadow: 0 5px 15px rgba(52, 68, 45, 0.2);
+}
+
+#customTip {
+    width: 100%;
+    height: 48px;
+    margin-top: 12px;
+    padding: 0 15px;
+    border: 1px solid #777A60;
+    border-radius: 15px;
+    outline: none;
+    background: #F8F0E5;
+    font-family: inherit;
+    font-size: 16px;
+    color: #293321;
+}
+
+#customTip[hidden] {
+    display: none;
+}
+
+
+
+.result-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #D6D5B9;
+    border-radius: 23px;
+    padding: clamp(12px, 2.5vh, 22px) 8px;
+    margin-top: clamp(12px, 2.5vh, 22px);
+    position: relative;
+    overflow: hidden;
+}
+
+.result-box::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 1px solid rgba(52, 68, 45, 0.12);
+    border-radius: 50%;
+    right: -30px;
+    top: -70px;
+}
+
+.result {
+    text-align: center;
+    flex: 1;
+    min-width: 0;
+}
+
+.result p {
+    font-size: clamp(13px, 2vw, 24px);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.result h2 {
+    font-size: clamp(25px, 4.5vw, 51px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+}
+
+.divider {
+    height: clamp(45px, 9vh, 85px);
+    width: 2px;
+    background: #293321;
+}
+
+
+.calculate-btn {
+    width: 100%;
+    height: clamp(48px, 8vh, 67px);
+    margin-top: clamp(12px, 2.5vh, 21px);
+    border: none;
+    border-radius: 40px;
+    background: #293321;
+    color: #F4E9D9;
+    font-family: inherit;
+    font-size: clamp(17px, 2.3vw, 26px);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.calculate-btn:hover {
+    background: #536047;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(41, 51, 33, 0.2);
+}
+
+
+
+@media (max-width: 768px) {
+
+    .calculator {
+        width: 92vw;
+    }
+
+    .shape-one {
+        right: -15%;
+    }
+
+    .shape-two {
+        left: -10%;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .calculator {
+        width: 100%;
+        padding: 25px 19px;
+        border-radius: 30px;
+    }
+
+    .header {
+        margin-bottom: 12px;
+    }
+
+    .header h1 {
+        font-size: clamp(43px, 12vw, 58px);
+        letter-spacing: -2px;
+    }
+
+    .header p {
+        font-size: 15px;
+        margin-top: 12px;
+    }
+
+    .heading-line {
+        width: 190px;
+        margin-top: 13px;
+    }
+
+    .cloche {
+        width: 80px;
+    }
+
+    .input-section label {
+        font-size: 17px;
+        margin: 15px 0 9px;
+    }
+
+    .bill-input {
+        height: 58px;
+        border-radius: 15px;
+        padding: 0 15px;
+    }
+
+    .bill-input span,
+    .bill-input input {
+        font-size: 27px;
+    }
+
+    .tip-options {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .tip-btn {
+        height: 46px;
+        font-size: 15px;
+    }
+
+    .result-box {
+        border-radius: 18px;
+        padding: 15px 5px;
+        margin-top: 17px;
+    }
+
+    .result p {
+        font-size: 14px;
+    }
+
+    .result h2 {
+        font-size: clamp(23px, 7vw, 32px);
+    }
+
+    .divider {
+        height: 50px;
+    }
+
+    .calculate-btn {
+        height: 53px;
+        font-size: 19px;
+        margin-top: 15px;
+    }
+
+    body::after {
+        font-size: 35px;
+        left: 2%;
+        top: 5%;
+    }
+
+    .background-shape {
+        opacity: 0.35;
+    }
+
+}
+
+
+
+@media (max-height: 650px) {
+
+    .calculator {
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .header {
+        margin-bottom: 8px;
+    }
+
+    .header p {
+        margin-top: 8px;
+    }
+
+    .heading-line {
+        margin-top: 10px;
+    }
+
+    .input-section label {
+        margin: 9px 0 7px;
+    }
+
+    .result-box {
+        margin-top: 10px;
+        padding: 10px;
+    }
+
+    .calculate-btn {
+        margin-top: 10px;
+    }
+
+}
