@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
 
 * {
@@ -21,8 +20,6 @@ body {
     position: relative;
     isolation: isolate;
 }
-
-
 
 body::before {
     content: "";
@@ -70,9 +67,6 @@ body::before {
     border-radius: 50%;
 }
 
-
-
-
 .calculator {
     width: min(850px, 88vw);
     max-height: 94dvh;
@@ -85,7 +79,6 @@ body::before {
         0 25px 70px rgba(42, 49, 32, 0.18),
         inset 0 0 30px rgba(255, 255, 255, 0.3);
 }
-
 
 .header {
     display: flex;
@@ -124,8 +117,6 @@ body::before {
     width: 100%;
 }
 
-
-
 .input-section label {
     display: block;
     font-size: clamp(16px, 2.2vw, 24px);
@@ -156,6 +147,7 @@ body::before {
 
 .bill-input input {
     width: 100%;
+    min-width: 0;
     border: none;
     outline: none;
     background: transparent;
@@ -170,8 +162,6 @@ body::before {
 .bill-input input::-webkit-outer-spin-button {
     appearance: none;
 }
-
-
 
 .tip-options {
     display: grid;
@@ -222,8 +212,6 @@ body::before {
     display: none;
 }
 
-
-
 .result-box {
     display: flex;
     align-items: center;
@@ -269,9 +257,9 @@ body::before {
 .divider {
     height: clamp(45px, 9vh, 85px);
     width: 2px;
+    flex-shrink: 0;
     background: #293321;
 }
-
 
 .calculate-btn {
     width: 100%;
@@ -294,7 +282,82 @@ body::before {
     box-shadow: 0 8px 20px rgba(41, 51, 33, 0.2);
 }
 
+@media (min-width: 769px) and (max-width: 1440px) {
 
+    .calculator {
+        width: min(760px, 78vw);
+        max-height: 90dvh;
+        padding: 22px 42px;
+        border-radius: 38px;
+    }
+
+    .header {
+        margin-bottom: 12px;
+    }
+
+    .header h1 {
+        font-size: clamp(48px, 4.5vw, 62px);
+    }
+
+    .header p {
+        font-size: 19px;
+        margin-top: 9px;
+    }
+
+    .heading-line {
+        width: 250px;
+        margin-top: 12px;
+    }
+
+    .cloche {
+        width: 110px;
+    }
+
+    .input-section label {
+        font-size: 19px;
+        margin: 12px 0 8px;
+    }
+
+    .bill-input {
+        height: 58px;
+        border-radius: 15px;
+    }
+
+    .bill-input span,
+    .bill-input input {
+        font-size: 29px;
+    }
+
+    .tip-btn {
+        height: 48px;
+        font-size: 17px;
+    }
+
+    .result-box {
+        padding: 13px 8px;
+        margin-top: 14px;
+        border-radius: 18px;
+    }
+
+    .result p {
+        font-size: 17px;
+    }
+
+    .result h2 {
+        font-size: 35px;
+    }
+
+    .divider {
+        height: 55px;
+    }
+
+    .calculate-btn {
+        height: 52px;
+        margin-top: 13px;
+        font-size: 20px;
+    }
+
+}
 
 @media (max-width: 768px) {
 
@@ -311,7 +374,6 @@ body::before {
     }
 
 }
-
 
 @media (max-width: 480px) {
 
@@ -410,38 +472,137 @@ body::before {
 
 }
 
-
-
-@media (max-height: 650px) {
+@media (max-height: 650px) and (min-width: 481px) {
 
     .calculator {
-        padding-top: 15px;
-        padding-bottom: 15px;
+        padding-top: 12px;
+        padding-bottom: 12px;
     }
 
     .header {
-        margin-bottom: 8px;
+        margin-bottom: 7px;
+    }
+
+    .header h1 {
+        font-size: 43px;
     }
 
     .header p {
-        margin-top: 8px;
+        margin-top: 5px;
+        font-size: 16px;
     }
 
     .heading-line {
-        margin-top: 10px;
+        margin-top: 8px;
+    }
+
+    .cloche {
+        width: 85px;
     }
 
     .input-section label {
-        margin: 9px 0 7px;
+        margin: 7px 0 5px;
+    }
+
+    .bill-input {
+        height: 46px;
+    }
+
+    .tip-btn {
+        height: 39px;
     }
 
     .result-box {
-        margin-top: 10px;
-        padding: 10px;
+        margin-top: 8px;
+        padding: 8px;
+    }
+
+    .result h2 {
+        font-size: 29px;
+    }
+
+    .divider {
+        height: 42px;
     }
 
     .calculate-btn {
+        height: 42px;
+        margin-top: 8px;
+    }
+
+}
+
+@media (min-width: 769px) {
+
+    .calculator {
+        width: 730px;
+        max-height: 85dvh;
+        padding: 25px 46px;
+        border-radius: 38px;
+    }
+
+    .header {
+        margin-bottom: 15px;
+    }
+
+    .header h1 {
+        font-size: 58px;
+    }
+
+    .header p {
+        font-size: 19px;
         margin-top: 10px;
+    }
+
+    .heading-line {
+        width: 275px;
+        margin-top: 12px;
+    }
+
+    .cloche {
+        width: 115px;
+    }
+
+    .input-section label {
+        font-size: 19px;
+        margin: 13px 0 9px;
+    }
+
+    .bill-input {
+        height: 62px;
+    }
+
+    .bill-input span,
+    .bill-input input {
+        font-size: 30px;
+    }
+
+    .tip-btn {
+        height: 52px;
+        font-size: 17px;
+    }
+
+    .result-box {
+        margin-top: 16px;
+        padding: 15px 8px;
+    }
+
+    .result p {
+        font-size: 18px;
+    }
+
+    .result h2 {
+        font-size: 38px;
+    }
+
+    .divider {
+        height: 60px;
+    }
+
+    .calculate-btn {
+        height: 55px;
+        margin-top: 15px;
+        font-size: 21px;
     }
 
 }
