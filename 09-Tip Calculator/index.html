@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+    <div class="background-shape shape-three"></div>
+
+    <main class="calculator">
+
+        <header class="header">
+            <div>
+                <h1>Tip<br>Calculator</h1>
+                <p>Good food. Better vibes.</p>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="cloche">
+                <svg viewBox="0 0 150 110" fill="none">
+                    <path d="M75 15V5" stroke="#26321D" stroke-width="3"/>
+                    <circle cx="75" cy="5" r="5" stroke="#26321D" stroke-width="3"/>
+                    <path d="M22 83C22 54 46 30 75 30C104 30 128 54 128 83" stroke="#26321D" stroke-width="3"/>
+                    <path d="M15 84H135" stroke="#26321D" stroke-width="3"/>
+                    <path d="M8 91H142" stroke="#26321D" stroke-width="3"/>
+                </svg>
+            </div>
+        </header>
+
+        <section class="input-section">
+
+            <label for="billAmount">Bill Amount</label>
+
+            <div class="bill-input">
+                <span>$</span>
+                <input type="number" id="billAmount" value="50" min="0" placeholder="0.00">
+            </div>
+
+            <label>Tip Percentage</label>
+
+            <div class="tip-options">
+                <button class="tip-btn" data-tip="10">10%</button>
+                <button class="tip-btn" data-tip="15">15%</button>
+                <button class="tip-btn active" data-tip="20">20%</button>
+                <button class="tip-btn" data-tip="25">25%</button>
+                <button class="tip-btn" id="customBtn">Custom</button>
+            </div>
+
+            <input type="number" id="customTip" placeholder="Enter custom percentage" min="0" max="100" hidden>
+
+        </section>
+
+        <section class="result-box">
+
+            <div class="result">
+                <p>Tip Amount</p>
+                <h2 id="tipAmount">$10.00</h2>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="result">
+                <p>Total Amount</p>
+                <h2 id="totalAmount">$60.00</h2>
+            </div>
+
+        </section>
+
+        <button class="calculate-btn" id="calculateBtn">
+            Calculate
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
