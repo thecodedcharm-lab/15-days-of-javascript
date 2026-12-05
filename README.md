@@ -25,9 +25,9 @@ Instead of just learning concepts, I'm turning them into working projects, one d
 | 06 | Character Counter | ✅ Completed |
 | 07 | Simple Calculator |  ✅ Completed  |
 | 08 | Password-Security | ✅ Completed |
-| 09 | Coming Soon | ⏳ |
-| 10 | Coming Soon | ⏳ |
-| 11 | Coming Soon | ⏳ |
+| 09 | Tip Calculator | ✅ Completed |
+| 10 | To Do List | ✅ Completed |
+| 11 | Tic Tac Toe | ✅ Completed |
 | 12 | Coming Soon | ⏳ |
 | 13 | Coming Soon | ⏳ |
 | 14 | Coming Soon | ⏳ |
@@ -49,7 +49,7 @@ Every project is an opportunity to:
 
 ## 📈 Progress
 
-**Day 08 / 15 completed**
+**Day 11 / 15 completed**
 
 15 days. 15 projects. A lot of learning ahead!
 
