@@ -1,4 +1,4 @@
-# Day 11 – JavaScript Learning 🚀
+# Day 10 – JavaScript Learning 🚀
 
 ## 📝 To-Do List
 
@@ -29,4 +29,4 @@ Created a basic To-Do List using HTML, CSS, and JavaScript.
 ### What I Learned
 Practiced DOM manipulation and learned how JavaScript can dynamically create, display, and remove HTML elements based on user interactions.
 
-**Day 11/15 – Consistency is the key! 💻**
+**Day 10/15 – Consistency is the key! 💻**
