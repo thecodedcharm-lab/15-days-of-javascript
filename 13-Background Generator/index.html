@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app">
+
+        <nav>
+            <div class="logo">
+                <span class="logo-icon">✳</span>
+                Gradient<span>Studio</span>
+            </div>
+            <div class="nav-tag">CREATIVE TOOLKIT</div>
+        </nav>
+
+        <main>
+            <section class="heading">
+                <span class="eyebrow">✦ YOUR CREATIVE PLAYGROUND</span>
+                <h1>Make backgrounds<br><span>unforgettable.</span></h1>
+                <p>Create stunning gradients. Experiment with colors. Make something beautiful.</p>
+            </section>
+
+            <section class="workspace">
+
+                <div class="preview-area">
+                    <div class="preview" id="preview">
+                        <div class="preview-content">
+                            <span>YOUR CANVAS</span>
+                            <h2>Beautifully<br>blended.</h2>
+                            <p>Every color has a story.</p>
+                        </div>
+                        <div class="preview-bottom">
+                            <span>LIVE PREVIEW</span>
+                            <span class="live-dot"></span>
+                        </div>
+                    </div>
+
+                    <div class="code-box">
+                        <div class="code-header">
+                            <span>CSS OUTPUT</span>
+                            <button id="copyBtn">COPY CODE ↗</button>
+                        </div>
+                        <code id="cssCode"></code>
+                    </div>
+                </div>
+
+                <aside class="controls">
+
+                    <div class="control-heading">
+                        <h3>Customize</h3>
+                        <button id="randomBtn">✧ Randomize</button>
+                    </div>
+
+                    <div class="control-group">
+                        <label>GRADIENT TYPE</label>
+                        <div class="type-buttons">
+                            <button class="type active" data-type="linear">Linear</button>
+                            <button class="type" data-type="radial">Radial</button>
+                            <button class="type" data-type="conic">Conic</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="label-row">
+                            <label>COLORS</label>
+                            <span>2 COLORS</span>
+                        </div>
+                        <div class="color-inputs">
+                            <div>
+                                <input type="color" id="color1" value="#8B5CF6">
+                                <span id="hex1">#8B5CF6</span>
+                            </div>
+                            <div>
+                                <input type="color" id="color2" value="#EC4899">
+                                <span id="hex2">#EC4899</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="control-group" id="angleGroup">
+                        <div class="label-row">
+                            <label>GRADIENT ANGLE</label>
+                            <span id="angleValue">135°</span>
+                        </div>
+                        <input type="range" id="angle" min="0" max="360" value="135">
+                    </div>
+
+                    <div class="control-group">
+                        <div class="label-row">
+                            <label>PRESET COLLECTION</label>
+                            <span>EXPLORE</span>
+                        </div>
+                        <div class="presets">
+                            <button style="--a:#8B5CF6;--b:#EC4899" data-a="#8B5CF6" data-b="#EC4899"></button>
+                            <button style="--a:#06B6D4;--b:#3B82F6" data-a="#06B6D4" data-b="#3B82F6"></button>
+                            <button style="--a:#F97316;--b:#EF4444" data-a="#F97316" data-b="#EF4444"></button>
+                            <button style="--a:#10B981;--b:#064E3B" data-a="#10B981" data-b="#064E3B"></button>
+                            <button style="--a:#F472B6;--b:#A855F7" data-a="#F472B6" data-b="#A855F7"></button>
+                            <button style="--a:#FACC15;--b:#F97316" data-a="#FACC15" data-b="#F97316"></button>
+                            <button style="--a:#0F172A;--b:#6366F1" data-a="#0F172A" data-b="#6366F1"></button>
+                            <button style="--a:#14B8A6;--b:#A3E635" data-a="#14B8A6" data-b="#A3E635"></button>
+                        </div>
+                    </div>
+
+                    <button class="generate-btn" id="generateBtn">
+                        Generate Gradient <span>✦</span>
+                    </button>
+
+                </aside>
+            </section>
+        </main>
+
+        <footer>
+            <span>MADE FOR CREATIVE MINDS.</span>
+            <span>GRADIENT STUDIO © 2026</span>
+        </footer>
+
+    </div>
+
+    <div class="toast" id="toast">✓ CSS copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
