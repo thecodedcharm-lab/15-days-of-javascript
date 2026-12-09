@@ -28,10 +28,10 @@ Instead of just learning concepts, I'm turning them into working projects, one d
 | 09 | Tip Calculator | ✅ Completed |
 | 10 | To Do List | ✅ Completed |
 | 11 | Tic Tac Toe | ✅ Completed |
-| 12 | Coming Soon | ⏳ |
-| 13 | Coming Soon | ⏳ |
-| 14 | Coming Soon | ⏳ |
-| 15 | Coming Soon | ⏳ |
+| 12 | Image Slider | ✅ Completed  |
+| 13 | Background Gernerator | ✅ Completed  |
+| 14 | Quiz App | ✅ Completed  |
+| 15 | Stop Watch | ✅ Completed  |
 
 ## 🛠️ Technologies
 
@@ -49,7 +49,7 @@ Every project is an opportunity to:
 
 ## 📈 Progress
 
-**Day 11 / 15 completed**
+**Day 15 / 15 completed**
 
 15 days. 15 projects. A lot of learning ahead!
 
