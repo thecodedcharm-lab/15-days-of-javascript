@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Stopwatch</h1>
+        <p class="subtitle">Make every second count!</p>
+
+        <div class="stopwatch">
+            <div class="time" id="time">00:00:00</div>
+            <p class="label">MINUTES : SECONDS : MILLISECONDS</p>
+        </div>
+
+        <div class="buttons">
+            <button id="start">Start</button>
+            <button id="pause">Pause</button>
+            <button id="reset">Reset</button>
+        </div>
+
+        <div class="lap-section">
+            <h3>Lap Times</h3>
+            <ul id="laps"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
